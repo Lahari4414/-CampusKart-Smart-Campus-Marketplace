@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusKart | Checkout</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+                        TOP BAR
+===================================================== -->
+
+<div class="top-bar">
+
+    <div class="container">
+
+        <div class="d-flex justify-content-end align-items-center">
+
+            <a href="login.html" class="me-4">
+                Login
+            </a>
+
+            <a href="register.html">
+                Register
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+                        NAVBAR
+===================================================== -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+
+            <img
+                src="../Assets/logo.png"
+                alt="CampusKart Logo">
+
+        </a>
+
+
+        <button
+            class="navbar-toggler bg-light"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <div
+            class="collapse navbar-collapse"
+            id="navbar">
+
+
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="index.html">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item dropdown">
+
+                    <a
+                        class="nav-link dropdown-toggle"
+                        href="#"
+                        data-bs-toggle="dropdown">
+
+                        Categories
+
+                    </a>
+
+
+                    <ul class="dropdown-menu">
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Books
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Electronics
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Furniture
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Sports
+                            </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="#">
+                                Lab Equipment
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="products.html">
+
+                        Products
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="sell-item.html">
+
+                        Sell Item
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="about.html">
+
+                        About
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="contact.html">
+
+                        Contact
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+
+
+            <!-- SEARCH -->
+
+            <form class="d-flex me-4">
+
+                <input
+                    class="form-control search-box"
+                    type="search"
+                    placeholder="Search Products">
+
+                <button
+                    class="btn btn-danger ms-2"
+                    type="button">
+
+                    <i class="fas fa-search"></i>
+
+                </button>
+
+            </form>
+
+
+
+            <!-- RIGHT ICONS -->
+
+            <div class="icons d-flex align-items-center">
+
+                <a
+                    href="wishlist.html"
+                    class="me-3">
+
+                    <i class="far fa-heart"></i>
+
+                    Wishlist
+
+                </a>
+
+
+                <a
+                    href="cart.html"
+                    class="me-3">
+
+                    <i class="fas fa-shopping-cart"></i>
+
+                    Cart
+
+                </a>
+
+
+                <div class="dropdown">
+
+                    <a
+                        class="dropdown-toggle text-white text-decoration-none"
+                        href="#"
+                        data-bs-toggle="dropdown">
+
+                        <i class="far fa-user"></i>
+
+                        Profile
+
+                    </a>
+
+
+                    <ul class="dropdown-menu dropdown-menu-end">
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="profile.html">
+
+                                My Profile
+
+                            </a>
+
+                        </li>
+
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="my-products.html">
+
+                                My Products
+
+                            </a>
+
+                        </li>
+
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="#">
+
+                                Orders
+
+                            </a>
+
+                        </li>
+
+
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="login.html">
+
+                                Logout
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- =====================================================
+                    CHECKOUT BANNER
+===================================================== -->
+
+<section class="products-banner">
+
+    <div class="container text-center">
+
+        <h1>
+
+            Checkout
+
+        </h1>
+
+        <p>
+
+            Complete your order securely.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+                    CHECKOUT SECTION
+===================================================== -->
+
+<section class="container py-5">
+
+    <div class="row g-4">
+
+
+        <!-- =================================================
+                        CUSTOMER DETAILS
+        ================================================== -->
+
+        <div class="col-lg-7">
+
+            <div class="summary-card">
+
+                <h3 class="mb-4">
+
+                    <i class="fas fa-user text-danger"></i>
+
+                    Customer Details
+
+                </h3>
+
+
+                <!-- NAME -->
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+
+                        Full Name
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customerName"
+                        class="form-control"
+                        placeholder="Enter your full name">
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+
+                        Email Address
+
+                    </label>
+
+                    <input
+                        type="email"
+                        id="customerEmail"
+                        class="form-control"
+                        placeholder="Enter your email">
+
+                </div>
+
+
+                <!-- PHONE -->
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+
+                        Phone Number
+
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="customerPhone"
+                        class="form-control"
+                        placeholder="Enter your phone number">
+
+                </div>
+
+
+                <!-- ADDRESS -->
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+
+                        Delivery Address
+
+                    </label>
+
+                    <textarea
+                        id="customerAddress"
+                        class="form-control"
+                        rows="4"
+                        placeholder="Enter your delivery address"></textarea>
+
+                </div>
+
+
+                <!-- CAMPUS -->
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+
+                        Campus / College
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customerCampus"
+                        class="form-control"
+                        placeholder="Enter your college name">
+
+                </div>
+
+
+                <!-- PAYMENT -->
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+
+                        Payment Method
+
+                    </label>
+
+
+                    <select
+                        id="paymentMethod"
+                        class="form-select">
+
+                        <option value="">
+
+                            Select Payment Method
+
+                        </option>
+
+                        <option value="cod">
+
+                            Cash on Delivery
+
+                        </option>
+
+                        <option value="upi">
+
+                            UPI
+
+                        </option>
+
+                        <option value="card">
+
+                            Credit / Debit Card
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+                        ORDER SUMMARY
+        ================================================== -->
+
+        <div class="col-lg-5">
+
+            <div class="summary-card">
+
+                <h3 class="mb-4">
+
+                    <i class="fas fa-receipt text-danger"></i>
+
+                    Order Summary
+
+                </h3>
+
+
+                <!-- PRODUCTS -->
+
+                <div id="checkoutProducts">
+
+                    <!-- JavaScript will load cart products -->
+
+                </div>
+
+
+                <hr>
+
+
+                <!-- SUBTOTAL -->
+
+                <div class="d-flex justify-content-between mb-3">
+
+                    <span>
+
+                        Subtotal
+
+                    </span>
+
+                    <span id="checkoutSubtotal">
+
+                        ₹0
+
+                    </span>
+
+                </div>
+
+
+                <!-- DISCOUNT -->
+
+                <div class="d-flex justify-content-between mb-3">
+
+                    <span>
+
+                        Discount
+
+                    </span>
+
+                    <span
+                        id="checkoutDiscount"
+                        class="text-success">
+
+                        - ₹0
+
+                    </span>
+
+                </div>
+
+
+                <!-- DELIVERY -->
+
+                <div class="d-flex justify-content-between mb-3">
+
+                    <span>
+
+                        Delivery Charges
+
+                    </span>
+
+                    <span>
+
+                        FREE
+
+                    </span>
+
+                </div>
+
+
+                <!-- GST -->
+
+                <div class="d-flex justify-content-between mb-3">
+
+                    <span>
+
+                        GST (18%)
+
+                    </span>
+
+                    <span id="checkoutGST">
+
+                        ₹0
+
+                    </span>
+
+                </div>
+
+
+                <hr>
+
+
+                <!-- GRAND TOTAL -->
+
+                <div class="d-flex justify-content-between">
+
+                    <h4>
+
+                        Grand Total
+
+                    </h4>
+
+                    <h3
+                        id="checkoutGrandTotal"
+                        class="text-danger">
+
+                        ₹0
+
+                    </h3>
+
+                </div>
+
+
+                <!-- PLACE ORDER -->
+
+                <button
+                    id="placeOrderBtn"
+                    class="btn btn-danger w-100 mt-4 btn-lg">
+
+                    <i class="fas fa-check-circle"></i>
+
+                    Place Order
+
+                </button>
+
+
+                <a
+                    href="cart.html"
+                    class="btn btn-outline-light w-100 mt-3">
+
+                    <i class="fas fa-arrow-left"></i>
+
+                    Back To Cart
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+                        FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="text-center">
+
+            <p>
+
+                © 2026 CampusKart. All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================================
+                    JAVASCRIPT
+===================================================== -->
+
+<script src="../js/script.js"></script>
+
+
+</body>
+
+</html>

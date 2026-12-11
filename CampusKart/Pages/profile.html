@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusKart | Smart Campus Marketplace</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+        TOP BAR
+============================ -->
+
+<div class="top-bar">
+
+    <div class="container">
+
+        <div class="d-flex justify-content-end align-items-center">
+
+            <a href="login.html" class="me-4">
+                Login
+            </a>
+
+            <a href="register.html">
+                Register
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===========================
+        NAVBAR
+============================ -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="index.html">
+
+<img src="../Assets/logo.png" alt="CampusKart Logo">
+
+</a>
+
+<button class="navbar-toggler bg-light"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbar">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbar">
+
+<ul class="navbar-nav mx-auto">
+
+<li class="nav-item">
+
+<a class="nav-link active" href="index.html">
+
+Home
+
+</a>
+
+</li>
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle"
+
+href="#"
+
+data-bs-toggle="dropdown">
+
+Categories
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li><a class="dropdown-item" href="#">Books</a></li>
+
+<li><a class="dropdown-item" href="#">Electronics</a></li>
+
+<li><a class="dropdown-item" href="#">Furniture</a></li>
+
+<li><a class="dropdown-item" href="#">Sports</a></li>
+
+<li><a class="dropdown-item" href="#">Lab Equipment</a></li>
+
+<li><a class="dropdown-item" href="#">Cycles</a></li>
+
+</ul>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="products.html">
+
+Products
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="sell-item.html">
+
+Sell Item
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="about.html">
+
+About
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="contact.html">
+
+Contact
+
+</a>
+
+</li>
+</li>
+
+</ul>
+
+<!-- Search -->
+
+<form class="d-flex me-4">
+
+<input
+
+class="form-control search-box"
+
+type="search"
+
+placeholder="Search Products">
+
+<button class="btn btn-danger ms-2">
+
+<i class="fas fa-search"></i>
+
+</button>
+
+</form>
+
+<!-- Right Icons -->
+
+<div class="icons d-flex align-items-center">
+
+<a href="wishlist.html" class="me-3">
+
+<i class="far fa-heart"></i>
+
+Wishlist
+
+</a>
+
+<a href="cart.html" class="me-3">
+
+<i class="fas fa-shopping-cart"></i>
+
+Cart
+
+</a>
+
+<!-- Profile Dropdown -->
+
+<div class="dropdown">
+
+<a class="dropdown-toggle text-white text-decoration-none"
+
+href="#"
+
+data-bs-toggle="dropdown">
+
+<i class="far fa-user"></i>
+
+Profile
+
+</a>
+
+<ul class="dropdown-menu dropdown-menu-end">
+
+<li>
+
+<a class="dropdown-item"
+
+href="profile.html">
+
+My Profile
+
+</a>
+
+</li>
+
+<li>
+
+<a class="dropdown-item"
+
+href="my-products.html">
+
+My Products
+
+</a>
+
+</li>
+
+<li>
+
+<a class="dropdown-item"
+
+href="#">
+
+Orders
+
+</a>
+
+</li>
+
+<li><hr class="dropdown-divider"></li>
+
+<li>
+
+<a class="dropdown-item"
+
+href="login.html">
+
+Logout
+
+</a>
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- ================= PROFILE BANNER ================= -->
+
+<section class="products-banner">
+
+    <div class="container text-center">
+
+        <h1>My Profile</h1>
+
+        <p>Manage your CampusKart account and activities.</p>
+
+    </div>
+
+</section>
+
+<!-- ================= PROFILE SECTION ================= -->
+
+<section class="container py-5">
+
+<div class="row g-4">
+
+<!-- Left Side -->
+
+<div class="col-lg-4">
+
+<div class="profile-card text-center">
+
+<img src="../Assets/profile/profile.jpg"
+
+class="profile-img"
+
+alt="Profile">
+
+<h3 class="mt-3">
+
+Lahari
+
+</h3>
+
+<p class="text-secondary">
+
+Computer Science Student
+
+</p>
+
+<hr>
+
+<p>
+
+<i class="fas fa-envelope text-danger me-2"></i>
+
+lahari@gmail.com
+
+</p>
+
+<p>
+
+<i class="fas fa-phone text-danger me-2"></i>
+
++91 9876543210
+
+</p>
+
+<p>
+
+<i class="fas fa-map-marker-alt text-danger me-2"></i>
+
+Guntur, Andhra Pradesh
+
+</p>
+
+<button class="btn btn-danger w-100 mt-3">
+
+Edit Profile
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Right Side -->
+
+<div class="col-lg-8">
+
+<div class="profile-card">
+
+<h3>
+
+Personal Information
+
+</h3>
+
+<hr>
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+
+Full Name
+
+</label>
+
+<input
+
+type="text"
+
+class="form-control"
+
+value="Lahari"
+
+readonly>
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+
+Email
+
+</label>
+
+<input
+
+type="email"
+
+class="form-control"
+
+value="lahari@gmail.com"
+
+readonly>
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+
+Phone
+
+</label>
+
+<input
+
+type="text"
+
+class="form-control"
+
+value="+91 9876543210"
+
+readonly>
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+
+College
+
+</label>
+
+<input
+
+type="text"
+
+class="form-control"
+
+value="KHIT"
+
+readonly>
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+
+Branch
+
+</label>
+
+<input
+
+type="text"
+
+class="form-control"
+
+value="CSE - Data Science"
+
+readonly>
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label class="form-label">
+
+Year
+
+</label>
+
+<input
+
+type="text"
+
+class="form-control"
+
+value="Final Year"
+
+readonly>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= DASHBOARD ================= -->
+
+<section class="container pb-5">
+
+<div class="row g-4">
+
+<!-- Orders -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="dashboard-card text-center">
+
+<i class="fas fa-box-open"></i>
+
+<h2>12</h2>
+
+<h5>Orders</h5>
+
+<p>Products Purchased</p>
+
+<a href="#" class="btn btn-danger btn-sm">
+
+View Orders
+
+</a>
+
+</div>
+
+</div>
+
+<!-- Wishlist -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="dashboard-card text-center">
+
+<i class="fas fa-heart"></i>
+
+<h2>8</h2>
+
+<h5>Wishlist</h5>
+
+<p>Saved Products</p>
+
+<a href="wishlist.html" class="btn btn-danger btn-sm">
+
+Open Wishlist
+
+</a>
+
+</div>
+
+</div>
+
+<!-- Cart -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="dashboard-card text-center">
+
+<i class="fas fa-shopping-cart"></i>
+
+<h2>3</h2>
+
+<h5>Cart</h5>
+
+<p>Items Ready to Buy</p>
+
+<a href="cart.html" class="btn btn-danger btn-sm">
+
+View Cart
+
+</a>
+
+</div>
+
+</div>
+
+<!-- Selling -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="dashboard-card text-center">
+
+<i class="fas fa-store"></i>
+
+<h2>5</h2>
+
+<h5>My Products</h5>
+
+<p>Products Listed</p>
+
+<a href="my-products.html" class="btn btn-danger btn-sm">
+
+Manage
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= RECENT ORDERS ================= -->
+
+<section class="container pb-5">
+
+<div class="profile-card">
+
+<h3>
+
+<i class="fas fa-history text-danger"></i>
+
+Recent Orders
+
+</h3>
+
+<hr>
+
+<div class="table-responsive">
+
+<table class="table table-dark align-middle">
+
+<thead>
+
+<tr>
+
+<th>Order ID</th>
+
+<th>Product</th>
+
+<th>Date</th>
+
+<th>Status</th>
+
+<th>Amount</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>#CK1001</td>
+
+<td>Java Programming Book</td>
+
+<td>05 Aug 2026</td>
+
+<td>
+
+<span class="badge bg-success">
+
+Delivered
+
+</span>
+
+</td>
+
+<td>₹350</td>
+
+</tr>
+
+<tr>
+
+<td>#CK1002</td>
+
+<td>Wireless Mouse</td>
+
+<td>28 Jul 2026</td>
+
+<td>
+
+<span class="badge bg-warning text-dark">
+
+Processing
+
+</span>
+
+</td>
+
+<td>₹699</td>
+
+</tr>
+
+<tr>
+
+<td>#CK1003</td>
+
+<td>Laptop Backpack</td>
+
+<td>20 Jul 2026</td>
+
+<td>
+
+<span class="badge bg-info">
+
+Shipped
+
+</span>
+
+</td>
+
+<td>₹999</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= ACCOUNT SETTINGS ================= -->
+
+<section class="container pb-5">
+
+<div class="row g-4">
+
+<!-- Account Settings -->
+
+<div class="col-lg-6">
+
+<div class="profile-card">
+
+<h3>
+
+<i class="fas fa-user-cog text-danger"></i>
+
+Account Settings
+
+</h3>
+
+<hr>
+
+<div class="list-group">
+
+<a href="#" class="list-group-item list-group-item-action bg-dark text-white border-secondary">
+
+<i class="fas fa-user-edit text-danger me-2"></i>
+
+Edit Profile
+
+</a>
+
+<a href="#" class="list-group-item list-group-item-action bg-dark text-white border-secondary">
+
+<i class="fas fa-lock text-danger me-2"></i>
+
+Change Password
+
+</a>
+
+<a href="#" class="list-group-item list-group-item-action bg-dark text-white border-secondary">
+
+<i class="fas fa-key text-danger me-2"></i>
+
+Privacy Settings
+
+</a>
+
+<a href="#" class="list-group-item list-group-item-action bg-dark text-white border-secondary">
+
+<i class="fas fa-sign-out-alt text-danger me-2"></i>
+
+Logout
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Saved Address -->
+
+<div class="col-lg-6">
+
+<div class="profile-card">
+
+<h3>
+
+<i class="fas fa-map-marker-alt text-danger"></i>
+
+Saved Address
+
+</h3>
+
+<hr>
+
+<h5>Home</h5>
+
+<p>
+
+Lahari<br>
+
+Door No. 10-2-15,<br>
+
+Guntur,<br>
+
+Andhra Pradesh - 522001
+
+</p>
+
+<button class="btn btn-danger">
+
+<i class="fas fa-edit"></i>
+
+Edit Address
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= PAYMENT & NOTIFICATIONS ================= -->
+
+<section class="container pb-5">
+
+<div class="row g-4">
+
+<!-- Payment -->
+
+<div class="col-lg-6">
+
+<div class="profile-card">
+
+<h3>
+
+<i class="fas fa-credit-card text-danger"></i>
+
+Payment Method
+
+</h3>
+
+<hr>
+
+<div class="d-flex align-items-center">
+
+<i class="fab fa-cc-visa fa-3x text-primary me-3"></i>
+
+<div>
+
+<h5>Visa Card</h5>
+
+<p class="text-secondary">
+
+**** **** **** 4589
+
+</p>
+
+</div>
+
+</div>
+
+<button class="btn btn-danger mt-3">
+
+Manage Cards
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Notifications -->
+
+<div class="col-lg-6">
+
+<div class="profile-card">
+
+<h3>
+
+<i class="fas fa-bell text-danger"></i>
+
+Notifications
+
+</h3>
+
+<hr>
+
+<div class="form-check form-switch mb-3">
+
+<input class="form-check-input" type="checkbox" checked>
+
+<label class="form-check-label">
+
+Order Updates
+
+</label>
+
+</div>
+
+<div class="form-check form-switch mb-3">
+
+<input class="form-check-input" type="checkbox" checked>
+
+<label class="form-check-label">
+
+Wishlist Alerts
+
+</label>
+
+</div>
+
+<div class="form-check form-switch">
+
+<input class="form-check-input" type="checkbox">
+
+<label class="form-check-label">
+
+Promotional Emails
+
+</label>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section class="container pb-5">
+
+<div class="text-center mb-5">
+
+<h2 class="section-title">
+
+Achievements
+
+</h2>
+
+<p class="text-secondary">
+
+Your CampusKart Milestones
+
+</p>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-lg-4">
+
+<div class="achievement-card">
+
+<i class="fas fa-medal"></i>
+
+<h4>Top Buyer</h4>
+
+<p>
+
+Purchased more than 10 products successfully.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="achievement-card">
+
+<i class="fas fa-award"></i>
+
+<h4>Trusted Seller</h4>
+
+<p>
+
+Maintained a 5-Star seller rating.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="achievement-card">
+
+<i class="fas fa-star"></i>
+
+<h4>Premium Member</h4>
+
+<p>
+
+Active member of CampusKart Community.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= ACCOUNT STATISTICS ================= -->
+
+<section class="container pb-5">
+
+<div class="profile-card">
+
+<h3>
+
+<i class="fas fa-chart-line text-danger"></i>
+
+Account Statistics
+
+</h3>
+
+<hr>
+
+<div class="row text-center">
+
+<div class="col-md-3">
+
+<h2 class="text-danger">12</h2>
+
+<p>Total Orders</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h2 class="text-danger">5</h2>
+
+<p>Products Sold</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h2 class="text-danger">8</h2>
+
+<p>Wishlist Items</p>
+
+</div>
+
+<div class="col-md-3">
+
+<h2 class="text-danger">₹35,450</h2>
+
+<p>Total Savings</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= SUPPORT ================= -->
+
+<section class="container pb-5">
+
+<div class="support-section">
+
+<div class="row align-items-center">
+
+<div class="col-lg-8">
+
+<h2>
+
+Need Help With Your Account?
+
+</h2>
+
+<p>
+
+Our CampusKart support team is available 24×7 to help you with profile, orders, and account-related issues.
+
+</p>
+
+</div>
+
+<div class="col-lg-4 text-center">
+
+<a href="contact.html" class="btn btn-danger btn-lg">
+
+<i class="fas fa-headset"></i>
+
+Contact Support
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-lg-4">
+
+<img src="../Assets/logo.png" width="80">
+
+<h3 class="mt-3">
+
+CampusKart
+
+</h3>
+
+<p>
+
+CampusKart is India's trusted student marketplace to buy and sell books, electronics, furniture and other campus essentials.
+
+</p>
+
+</div>
+
+<div class="col-lg-2">
+
+<h5>Quick Links</h5>
+
+<ul class="footer-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="wishlist.html">Wishlist</a></li>
+
+<li><a href="cart.html">Cart</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="col-lg-3">
+
+<h5>Categories</h5>
+
+<ul class="footer-links">
+
+<li>Books</li>
+
+<li>Electronics</li>
+
+<li>Furniture</li>
+
+<li>Sports</li>
+
+<li>Stationery</li>
+
+</ul>
+
+</div>
+
+<div class="col-lg-3">
+
+<h5>Follow Us</h5>
+
+<div class="social-icons">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+<a href="#"><i class="fab fa-twitter"></i></a>
+
+</div>
+
+<p class="mt-4">
+
+support@campuskart.com
+
+</p>
+
+<p>
+
++91 9876543210
+
+</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<div class="text-center">
+
+<p>
+
+© 2026 CampusKart. All Rights Reserved.
+
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+<button id="topBtn">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+<script src="../js/script.js"></script>
+
+</body>
+
+</html>

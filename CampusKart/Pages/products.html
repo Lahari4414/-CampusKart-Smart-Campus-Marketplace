@@ -1,0 +1,1858 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusKart | Smart Campus Marketplace</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<!-- =====================================================
+                    TOP BAR
+===================================================== -->
+
+<div class="top-bar">
+
+    <div class="container">
+
+        <div class="d-flex justify-content-end align-items-center">
+
+            <a href="login.html" class="me-4">
+                Login
+            </a>
+
+            <a href="register.html">
+                Register
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+                    NAVBAR
+===================================================== -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+
+    <div class="container">
+
+        <!-- LOGO -->
+
+        <a class="navbar-brand" href="index.html">
+
+            <img
+                src="../Assets/logo.png"
+                alt="CampusKart Logo">
+
+        </a>
+
+
+        <!-- MOBILE MENU -->
+
+        <button
+            class="navbar-toggler bg-light"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <div
+            class="collapse navbar-collapse"
+            id="navbar">
+
+
+            <!-- NAVIGATION -->
+
+            <ul class="navbar-nav mx-auto">
+
+
+                <!-- HOME -->
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="index.html">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+
+                <!-- CATEGORIES -->
+
+                <li class="nav-item dropdown">
+
+                    <a
+                        class="nav-link dropdown-toggle"
+                        href="#"
+                        role="button"
+                        data-bs-toggle="dropdown">
+
+                        Categories
+
+                    </a>
+
+
+                    <ul class="dropdown-menu">
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="#">
+
+                                Books
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="#">
+
+                                Electronics
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="#">
+
+                                Furniture
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="#">
+
+                                Sports
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="#">
+
+                                Lab Equipment
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="#">
+
+                                Cycles
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </li>
+
+
+                <!-- PRODUCTS -->
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link active"
+                        href="products.html">
+
+                        Products
+
+                    </a>
+
+                </li>
+
+
+                <!-- SELL ITEM -->
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="sell-item.html">
+
+                        Sell Item
+
+                    </a>
+
+                </li>
+
+
+                <!-- ABOUT -->
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="about.html">
+
+                        About
+
+                    </a>
+
+                </li>
+
+
+                <!-- CONTACT -->
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="contact.html">
+
+                        Contact
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+
+            <!-- SEARCH -->
+
+            <form class="d-flex me-4">
+
+                <input
+                    class="form-control search-box"
+                    type="search"
+                    placeholder="Search Products">
+
+                <button
+                    class="btn btn-danger ms-2"
+                    type="submit">
+
+                    <i class="fas fa-search"></i>
+
+                </button>
+
+            </form>
+
+
+            <!-- RIGHT ICONS -->
+
+            <div class="icons d-flex align-items-center">
+
+
+                <!-- WISHLIST -->
+
+                <a
+                    href="wishlist.html"
+                    class="me-3">
+
+                    <i class="far fa-heart"></i>
+
+                    Wishlist
+
+                </a>
+
+
+                <!-- CART -->
+
+                <a
+                    href="cart.html"
+                    class="me-3">
+
+                    <i class="fas fa-shopping-cart"></i>
+
+                    Cart
+
+                    <span
+                        id="cartCount"
+                        class="badge bg-danger">
+
+                        0
+
+                    </span>
+
+                </a>
+
+
+                <!-- PROFILE -->
+
+                <div class="dropdown">
+
+                    <a
+                        class="dropdown-toggle text-white text-decoration-none"
+                        href="#"
+                        role="button"
+                        data-bs-toggle="dropdown">
+
+                        <i class="far fa-user"></i>
+
+                        Profile
+
+                    </a>
+
+
+                    <ul class="dropdown-menu dropdown-menu-end">
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="profile.html">
+
+                                My Profile
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="my-products.html">
+
+                                My Products
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="#">
+
+                                Orders
+
+                            </a>
+
+                        </li>
+
+                        <li>
+
+                            <hr class="dropdown-divider">
+
+                        </li>
+
+                        <li>
+
+                            <a
+                                class="dropdown-item"
+                                href="login.html">
+
+                                Logout
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- =====================================================
+                PRODUCTS BANNER
+===================================================== -->
+
+<section class="products-banner">
+
+    <div class="container text-center">
+
+        <h1>
+            Explore Products
+        </h1>
+
+        <p>
+            Discover Books, Electronics, Furniture and more at the best prices.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+                SEARCH & FILTER
+===================================================== -->
+
+<section class="container py-5">
+
+    <div class="filter-box">
+
+        <div class="row g-3 align-items-center">
+
+
+            <!-- SEARCH -->
+
+            <div class="col-lg-4">
+
+                <div class="input-group">
+
+                    <span class="input-group-text">
+
+                        <i class="fas fa-search"></i>
+
+                    </span>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        placeholder="Search Products">
+
+                </div>
+
+            </div>
+
+
+            <!-- CATEGORY -->
+
+            <div class="col-lg-3">
+
+                <select class="form-select">
+
+                    <option>
+                        All Categories
+                    </option>
+
+                    <option>
+                        Books
+                    </option>
+
+                    <option>
+                        Electronics
+                    </option>
+
+                    <option>
+                        Furniture
+                    </option>
+
+                    <option>
+                        Sports
+                    </option>
+
+                    <option>
+                        Lab Equipment
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- PRICE -->
+
+            <div class="col-lg-2">
+
+                <select class="form-select">
+
+                    <option>
+                        Price
+                    </option>
+
+                    <option>
+                        ₹0 - ₹500
+                    </option>
+
+                    <option>
+                        ₹500 - ₹2000
+                    </option>
+
+                    <option>
+                        ₹2000+
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- SORT -->
+
+            <div class="col-lg-3">
+
+                <select class="form-select">
+
+                    <option>
+                        Sort By
+                    </option>
+
+                    <option>
+                        Newest
+                    </option>
+
+                    <option>
+                        Price Low to High
+                    </option>
+
+                    <option>
+                        Price High to Low
+                    </option>
+
+                    <option>
+                        Most Popular
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+                FEATURED TITLE
+===================================================== -->
+
+<section class="container">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <h2 class="section-title">
+
+            Featured Products
+
+        </h2>
+
+        <span class="text-secondary">
+
+            12 Products Available
+
+        </span>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+                    PRODUCTS 1 - 6
+===================================================== -->
+
+<section class="container pb-5">
+
+    <div class="row g-4">
+
+
+        <!-- =================================================
+                    PRODUCT 1
+        ================================================== -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card product-card h-100">
+
+                <img
+                    src="../Assets/javaprogrammingbook.jfif"
+                    class="card-img-top"
+                    alt="Java Programming Book">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        Java Programming Book
+                    </h5>
+
+                    <p class="text-warning">
+                        ★★★★★
+                    </p>
+
+                    <p class="seller">
+                        Seller : Campus Store
+                    </p>
+
+                    <h4 class="price">
+                        ₹350
+                    </h4>
+
+                    <div class="d-grid gap-2 mt-3">
+
+                        <!-- WISHLIST -->
+                        <button
+                            class="btn btn-outline-danger add-wishlist"
+                            data-id="1"
+                            data-name="Java Programming Book"
+                            data-price="350"
+                            data-image="../Assets/javaprogrammingbook.jfif">
+
+                            <i class="far fa-heart"></i>
+                            Wishlist
+
+                        </button>
+
+                        <!-- DETAILS -->
+                        <a
+                            href="product-details.html"
+                            class="btn btn-outline-light">
+
+                            View Details
+
+                        </a>
+
+                        <!-- ADD TO CART -->
+                        <button
+                            class="btn btn-danger add-cart"
+                            data-id="1"
+                            data-name="Java Programming Book"
+                            data-price="350"
+                            data-image="../Assets/javaprogrammingbook.jfif">
+
+                            <i class="fas fa-shopping-cart"></i>
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+                    PRODUCT 2
+        ================================================== -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card product-card h-100">
+
+                <img
+                    src="../Assets/laptop.jpg"
+                    class="card-img-top"
+                    alt="Dell Inspiron Laptop">
+
+                <div class="card-body">
+
+                    <h5>
+                        Dell Inspiron Laptop
+                    </h5>
+
+                    <p class="text-warning">
+                        ★★★★★
+                    </p>
+
+                    <p class="seller">
+                        Seller : Rahul
+                    </p>
+
+                    <h4 class="price">
+                        ₹28,000
+                    </h4>
+
+                    <div class="d-grid gap-2">
+
+                        <!-- WISHLIST -->
+                        <button
+                            class="btn btn-outline-danger add-wishlist"
+                            data-id="2"
+                            data-name="Dell Inspiron Laptop"
+                            data-price="28000"
+                            data-image="../Assets/laptop.jpg">
+
+                            <i class="far fa-heart"></i>
+                            Wishlist
+
+                        </button>
+
+                        <!-- DETAILS -->
+                        <a
+                            href="product-details.html"
+                            class="btn btn-outline-light">
+
+                            View Details
+
+                        </a>
+
+                        <!-- ADD TO CART -->
+                        <button
+                            class="btn btn-danger add-cart"
+                            data-id="2"
+                            data-name="Dell Inspiron Laptop"
+                            data-price="28000"
+                            data-image="../Assets/laptop.jpg">
+
+                            <i class="fas fa-shopping-cart"></i>
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+                    PRODUCT 3
+        ================================================== -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card product-card h-100">
+
+                <img
+                    src="../Assets/caluculator.jfif"
+                    class="card-img-top"
+                    alt="Scientific Calculator">
+
+                <div class="card-body">
+
+                    <h5>
+                        Scientific Calculator
+                    </h5>
+
+                    <p class="text-warning">
+                        ★★★★★
+                    </p>
+
+                    <p class="seller">
+                        Seller : Priya
+                    </p>
+
+                    <h4 class="price">
+                        ₹550
+                    </h4>
+
+                    <div class="d-grid gap-2">
+
+                        <!-- WISHLIST -->
+                        <button
+                            class="btn btn-outline-danger add-wishlist"
+                            data-id="3"
+                            data-name="Scientific Calculator"
+                            data-price="550"
+                            data-image="../Assets/caluculator.jfif">
+
+                            <i class="far fa-heart"></i>
+                            Wishlist
+
+                        </button>
+
+                        <!-- DETAILS -->
+                        <a
+                            href="product-details.html"
+                            class="btn btn-outline-light">
+
+                            View Details
+
+                        </a>
+
+                        <!-- ADD TO CART -->
+                        <button
+                            class="btn btn-danger add-cart"
+                            data-id="3"
+                            data-name="Scientific Calculator"
+                            data-price="550"
+                            data-image="../Assets/caluculator.jfif">
+
+                            <i class="fas fa-shopping-cart"></i>
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+                    PRODUCT 4
+        ================================================== -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card product-card h-100">
+
+                <img
+                    src="../Assets/chair.jfif"
+                    class="card-img-top"
+                    alt="Study Chair">
+
+                <div class="card-body">
+
+                    <h5>
+                        Study Chair
+                    </h5>
+
+                    <p class="text-warning">
+                        ★★★★★
+                    </p>
+
+                    <p class="seller">
+                        Seller : Arjun
+                    </p>
+
+                    <h4 class="price">
+                        ₹1,200
+                    </h4>
+
+                    <div class="d-grid gap-2">
+
+                        <!-- WISHLIST -->
+                        <button
+                            class="btn btn-outline-danger add-wishlist"
+                            data-id="4"
+                            data-name="Study Chair"
+                            data-price="1200"
+                            data-image="../Assets/chair.jfif">
+
+                            <i class="far fa-heart"></i>
+                            Wishlist
+
+                        </button>
+
+                        <!-- DETAILS -->
+                        <a
+                            href="product-details.html"
+                            class="btn btn-outline-light">
+
+                            View Details
+
+                        </a>
+
+                        <!-- ADD TO CART -->
+                        <button
+                            class="btn btn-danger add-cart"
+                            data-id="4"
+                            data-name="Study Chair"
+                            data-price="1200"
+                            data-image="../Assets/chair.jfif">
+
+                            <i class="fas fa-shopping-cart"></i>
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+                    PRODUCT 5
+        ================================================== -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card product-card h-100">
+
+                <img
+                    src="../Assets/headphone.jfif"
+                    class="card-img-top"
+                    alt="Bluetooth Headphones">
+
+                <div class="card-body">
+
+                    <h5>
+                        Bluetooth Headphones
+                    </h5>
+
+                    <p class="text-warning">
+                        ★★★★☆
+                    </p>
+
+                    <p class="seller">
+                        Seller : Neha
+                    </p>
+
+                    <h4 class="price">
+                        ₹1,499
+                    </h4>
+
+                    <div class="d-grid gap-2">
+
+                        <!-- WISHLIST -->
+                        <button
+                            class="btn btn-outline-danger add-wishlist"
+                            data-id="5"
+                            data-name="Bluetooth Headphones"
+                            data-price="1499"
+                            data-image="../Assets/headphone.jfif">
+
+                            <i class="far fa-heart"></i>
+                            Wishlist
+
+                        </button>
+
+                        <!-- DETAILS -->
+                        <a
+                            href="product-details.html"
+                            class="btn btn-outline-light">
+
+                            View Details
+
+                        </a>
+
+                        <!-- ADD TO CART -->
+                        <button
+                            class="btn btn-danger add-cart"
+                            data-id="5"
+                            data-name="Bluetooth Headphones"
+                            data-price="1499"
+                            data-image="../Assets/headphone.jfif">
+
+                            <i class="fas fa-shopping-cart"></i>
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+                    PRODUCT 6
+        ================================================== -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card product-card h-100">
+
+                <img
+                    src="../Assets/Backpack.jpg"
+                    class="card-img-top"
+                    alt="College Backpack">
+
+                <div class="card-body">
+
+                    <h5>
+                        College Backpack
+                    </h5>
+
+                    <p class="text-warning">
+                        ★★★★★
+                    </p>
+
+                    <p class="seller">
+                        Seller : Akash
+                    </p>
+
+                    <h4 class="price">
+                        ₹899
+                    </h4>
+
+                    <div class="d-grid gap-2">
+
+                        <!-- WISHLIST -->
+                        <button
+                            class="btn btn-outline-danger add-wishlist"
+                            data-id="6"
+                            data-name="College Backpack"
+                            data-price="899"
+                            data-image="../Assets/Backpack.jpg">
+
+                            <i class="far fa-heart"></i>
+                            Wishlist
+
+                        </button>
+
+                        <!-- DETAILS -->
+                        <a
+                            href="product-details.html"
+                            class="btn btn-outline-light">
+
+                            View Details
+
+                        </a>
+
+                        <!-- ADD TO CART -->
+                        <button
+                            class="btn btn-danger add-cart"
+                            data-id="6"
+                            data-name="College Backpack"
+                            data-price="899"
+                            data-image="../Assets/Backpack.jpg">
+
+                            <i class="fas fa-shopping-cart"></i>
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+                    PRODUCTS 7 - 12
+===================================================== -->
+
+<section class="container pb-5">
+
+    <div class="row g-4">
+
+
+        <!-- =================================================
+                    PRODUCT 7
+        ================================================== -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card product-card h-100">
+
+                <img
+                    src="../Assets/products/keyboard.jpg"
+                    class="card-img-top"
+                    alt="Mechanical Keyboard">
+
+                <div class="card-body">
+
+                    <h5>
+                        Mechanical Keyboard
+                    </h5>
+
+                    <p class="text-warning">
+                        ★★★★★
+                    </p>
+
+                    <p class="seller">
+                        Seller : Rohit
+                    </p>
+
+                    <h4 class="price">
+                        ₹2,299
+                    </h4>
+
+                    <div class="d-grid gap-2">
+
+                        <!-- WISHLIST -->
+                        <button
+                            class="btn btn-outline-danger add-wishlist"
+                            data-id="7"
+                            data-name="Mechanical Keyboard"
+                            data-price="2299"
+                            data-image="../Assets/products/keyboard.jpg">
+
+                            <i class="far fa-heart"></i>
+                            Wishlist
+
+                        </button>
+
+                        <!-- DETAILS -->
+                        <a
+                            href="product-details.html"
+                            class="btn btn-outline-light">
+
+                            View Details
+
+                        </a>
+
+                        <!-- ADD TO CART -->
+                        <button
+                            class="btn btn-danger add-cart"
+                            data-id="7"
+                            data-name="Mechanical Keyboard"
+                            data-price="2299"
+                            data-image="../Assets/products/keyboard.jpg">
+
+                            <i class="fas fa-shopping-cart"></i>
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+                    PRODUCT 8
+        ================================================== -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card product-card h-100">
+
+                <img
+                    src="../Assets/products/table.jpg"
+                    class="card-img-top"
+                    alt="Study Table">
+
+                <div class="card-body">
+
+                    <h5>
+                        Study Table
+                    </h5>
+
+                    <p class="text-warning">
+                        ★★★★☆
+                    </p>
+
+                    <p class="seller">
+                        Seller : Sneha
+                    </p>
+
+                    <h4 class="price">
+                        ₹3,500
+                    </h4>
+
+                    <div class="d-grid gap-2">
+
+                        <!-- WISHLIST -->
+                        <button
+                            class="btn btn-outline-danger add-wishlist"
+                            data-id="8"
+                            data-name="Study Table"
+                            data-price="3500"
+                            data-image="../Assets/products/table.jpg">
+
+                            <i class="far fa-heart"></i>
+                            Wishlist
+
+                        </button>
+
+                        <!-- DETAILS -->
+                        <a
+                            href="product-details.html"
+                            class="btn btn-outline-light">
+
+                            View Details
+
+                        </a>
+
+                        <!-- ADD TO CART -->
+                        <button
+                            class="btn btn-danger add-cart"
+                            data-id="8"
+                            data-name="Study Table"
+                            data-price="3500"
+                            data-image="../Assets/products/table.jpg">
+
+                            <i class="fas fa-shopping-cart"></i>
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+                    PRODUCT 9
+        ================================================== -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card product-card h-100">
+
+                <img
+                    src="../Assets/products/cycle.jpg"
+                    class="card-img-top"
+                    alt="Mountain Cycle">
+
+                <div class="card-body">
+
+                    <h5>
+                        Mountain Cycle
+                    </h5>
+
+                    <p class="text-warning">
+                        ★★★★★
+                    </p>
+
+                    <p class="seller">
+                        Seller : Kiran
+                    </p>
+
+                    <h4 class="price">
+                        ₹5,999
+                    </h4>
+
+                    <div class="d-grid gap-2">
+
+                        <!-- WISHLIST -->
+                        <button
+                            class="btn btn-outline-danger add-wishlist"
+                            data-id="9"
+                            data-name="Mountain Cycle"
+                            data-price="5999"
+                            data-image="../Assets/products/cycle.jpg">
+
+                            <i class="far fa-heart"></i>
+                            Wishlist
+
+                        </button>
+
+                        <!-- DETAILS -->
+                        <a
+                            href="product-details.html"
+                            class="btn btn-outline-light">
+
+                            View Details
+
+                        </a>
+
+                        <!-- ADD TO CART -->
+                        <button
+                            class="btn btn-danger add-cart"
+                            data-id="9"
+                            data-name="Mountain Cycle"
+                            data-price="5999"
+                            data-image="../Assets/products/cycle.jpg">
+
+                            <i class="fas fa-shopping-cart"></i>
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+                    PRODUCT 10
+        ================================================== -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card product-card h-100">
+
+                <img
+                    src="../Assets/products/mouse.jpg"
+                    class="card-img-top"
+                    alt="Wireless Mouse">
+
+                <div class="card-body">
+
+                    <h5>
+                        Wireless Mouse
+                    </h5>
+
+                    <p class="text-warning">
+                        ★★★★★
+                    </p>
+
+                    <p class="seller">
+                        Seller : Campus Tech
+                    </p>
+
+                    <h4 class="price">
+                        ₹699
+                    </h4>
+
+                    <div class="d-grid gap-2">
+
+                        <!-- WISHLIST -->
+                        <button
+                            class="btn btn-outline-danger add-wishlist"
+                            data-id="10"
+                            data-name="Wireless Mouse"
+                            data-price="699"
+                            data-image="../Assets/products/mouse.jpg">
+
+                            <i class="far fa-heart"></i>
+                            Wishlist
+
+                        </button>
+
+                        <!-- DETAILS -->
+                        <a
+                            href="product-details.html"
+                            class="btn btn-outline-light">
+
+                            View Details
+
+                        </a>
+
+                        <!-- ADD TO CART -->
+                        <button
+                            class="btn btn-danger add-cart"
+                            data-id="10"
+                            data-name="Wireless Mouse"
+                            data-price="699"
+                            data-image="../Assets/products/mouse.jpg">
+
+                            <i class="fas fa-shopping-cart"></i>
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+                    PRODUCT 11
+        ================================================== -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card product-card h-100">
+
+                <img
+                    src="../Assets/products/monitor.jpg"
+                    class="card-img-top"
+                    alt="24 Inch Monitor">
+
+                <div class="card-body">
+
+                    <h5>
+                        24 Inch Monitor
+                    </h5>
+
+                    <p class="text-warning">
+                        ★★★★★
+                    </p>
+
+                    <p class="seller">
+                        Seller : Manoj
+                    </p>
+
+                    <h4 class="price">
+                        ₹7,800
+                    </h4>
+
+                    <div class="d-grid gap-2">
+
+                        <!-- WISHLIST -->
+                        <button
+                            class="btn btn-outline-danger add-wishlist"
+                            data-id="11"
+                            data-name="24 Inch Monitor"
+                            data-price="7800"
+                            data-image="../Assets/products/monitor.jpg">
+
+                            <i class="far fa-heart"></i>
+                            Wishlist
+
+                        </button>
+
+                        <!-- DETAILS -->
+                        <a
+                            href="product-details.html"
+                            class="btn btn-outline-light">
+
+                            View Details
+
+                        </a>
+
+                        <!-- ADD TO CART -->
+                        <button
+                            class="btn btn-danger add-cart"
+                            data-id="11"
+                            data-name="24 Inch Monitor"
+                            data-price="7800"
+                            data-image="../Assets/products/monitor.jpg">
+
+                            <i class="fas fa-shopping-cart"></i>
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+                    PRODUCT 12
+        ================================================== -->
+
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card product-card h-100">
+
+                <img
+                    src="../Assets/products/book2.jpg"
+                    class="card-img-top"
+                    alt="Data Structures Book">
+
+                <div class="card-body">
+
+                    <h5>
+                        Data Structures Book
+                    </h5>
+
+                    <p class="text-warning">
+                        ★★★★☆
+                    </p>
+
+                    <p class="seller">
+                        Seller : Library Club
+                    </p>
+
+                    <h4 class="price">
+                        ₹450
+                    </h4>
+
+                    <div class="d-grid gap-2">
+
+                        <!-- WISHLIST -->
+                        <button
+                            class="btn btn-outline-danger add-wishlist"
+                            data-id="12"
+                            data-name="Data Structures Book"
+                            data-price="450"
+                            data-image="../Assets/products/book2.jpg">
+
+                            <i class="far fa-heart"></i>
+                            Wishlist
+
+                        </button>
+
+                        <!-- DETAILS -->
+                        <a
+                            href="product-details.html"
+                            class="btn btn-outline-light">
+
+                            View Details
+
+                        </a>
+
+                        <!-- ADD TO CART -->
+                        <button
+                            class="btn btn-danger add-cart"
+                            data-id="12"
+                            data-name="Data Structures Book"
+                            data-price="450"
+                            data-image="../Assets/products/book2.jpg">
+
+                            <i class="fas fa-shopping-cart"></i>
+                            Add To Cart
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+                    PAGINATION
+===================================================== -->
+
+<section class="container pb-5">
+
+    <div class="row mt-2">
+
+        <div class="col text-center">
+
+            <nav>
+
+                <ul class="pagination justify-content-center">
+
+
+                    <li class="page-item disabled">
+
+                        <a class="page-link bg-dark text-white">
+
+                            Previous
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="page-item active">
+
+                        <a class="page-link bg-danger border-danger">
+
+                            1
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="page-item">
+
+                        <a class="page-link bg-dark text-white">
+
+                            2
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="page-item">
+
+                        <a class="page-link bg-dark text-white">
+
+                            Next
+
+                        </a>
+
+                    </li>
+
+
+                </ul>
+
+            </nav>
+
+
+            <p class="text-secondary mt-3">
+
+                Showing 1–12 of 12 Products
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+                        FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row">
+
+
+            <!-- ABOUT -->
+
+            <div class="col-lg-4">
+
+                <img
+                    src="../Assets/logo.png"
+                    width="80"
+                    alt="CampusKart Logo">
+
+
+                <h3 class="mt-3">
+
+                    CampusKart
+
+                </h3>
+
+
+                <p>
+
+                    CampusKart is India's smart campus marketplace
+                    where students buy and sell books, electronics,
+                    furniture and much more.
+
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="col-lg-2">
+
+                <h4>
+
+                    Quick Links
+
+                </h4>
+
+
+                <ul>
+
+                    <li>
+
+                        <a href="index.html">
+
+                            Home
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="products.html">
+
+                            Products
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="wishlist.html">
+
+                            Wishlist
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="cart.html">
+
+                            Cart
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="contact.html">
+
+                            Contact
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- CATEGORIES -->
+
+            <div class="col-lg-3">
+
+                <h4>
+
+                    Categories
+
+                </h4>
+
+
+                <ul>
+
+                    <li>Books</li>
+
+                    <li>Electronics</li>
+
+                    <li>Furniture</li>
+
+                    <li>Sports</li>
+
+                    <li>Stationery</li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- SOCIAL -->
+
+            <div class="col-lg-3">
+
+                <h4>
+
+                    Follow Us
+
+                </h4>
+
+
+                <div class="social-icons">
+
+                    <a href="#">
+
+                        <i class="fab fa-facebook-f"></i>
+
+                    </a>
+
+
+                    <a href="#">
+
+                        <i class="fab fa-instagram"></i>
+
+                    </a>
+
+
+                    <a href="#">
+
+                        <i class="fab fa-linkedin"></i>
+
+                    </a>
+
+
+                    <a href="#">
+
+                        <i class="fab fa-twitter"></i>
+
+                    </a>
+
+                </div>
+
+
+                <p class="mt-4">
+
+                    support@campuskart.com
+
+                </p>
+
+
+                <p>
+
+                    +91 9876543210
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <hr>
+
+
+        <div class="text-center">
+
+            <p>
+
+                © 2026 CampusKart. All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+                    BACK TO TOP
+===================================================== -->
+
+<button id="topBtn">
+
+    <i class="fas fa-arrow-up"></i>
+
+</button>
+
+
+<!-- =====================================================
+                BOOTSTRAP JAVASCRIPT
+===================================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<!-- =====================================================
+                    YOUR JAVASCRIPT
+===================================================== -->
+
+<script src="../js/script.js"></script>
+
+
+</body>
+
+</html>

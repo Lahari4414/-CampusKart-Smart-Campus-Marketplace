@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusKart | Smart Campus Marketplace</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+        TOP BAR
+============================ -->
+
+<div class="top-bar">
+
+    <div class="container">
+
+        <div class="d-flex justify-content-end align-items-center">
+
+            <a href="login.html" class="me-4">
+                Login
+            </a>
+
+            <a href="register.html">
+                Register
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ===========================
+        NAVBAR
+============================ -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="index.html">
+
+<img src="../Assets/logo.png" alt="CampusKart Logo">
+
+</a>
+
+<button class="navbar-toggler bg-light"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbar">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbar">
+
+<ul class="navbar-nav mx-auto">
+
+<li class="nav-item">
+
+<a class="nav-link active" href="index.html">
+
+Home
+
+</a>
+
+</li>
+
+<li class="nav-item dropdown">
+
+<a class="nav-link dropdown-toggle"
+
+href="#"
+
+data-bs-toggle="dropdown">
+
+Categories
+
+</a>
+
+<ul class="dropdown-menu">
+
+<li><a class="dropdown-item" href="#">Books</a></li>
+
+<li><a class="dropdown-item" href="#">Electronics</a></li>
+
+<li><a class="dropdown-item" href="#">Furniture</a></li>
+
+<li><a class="dropdown-item" href="#">Sports</a></li>
+
+<li><a class="dropdown-item" href="#">Lab Equipment</a></li>
+
+<li><a class="dropdown-item" href="#">Cycles</a></li>
+
+</ul>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="products.html">
+
+Products
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="sell-item.html">
+
+Sell Item
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="about.html">
+
+About
+
+</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="contact.html">
+
+Contact
+
+</a>
+
+</li>
+
+</ul>
+
+<!-- Search -->
+
+<form class="d-flex me-4">
+
+<input
+
+class="form-control search-box"
+
+type="search"
+
+placeholder="Search Products">
+
+<button class="btn btn-danger ms-2">
+
+<i class="fas fa-search"></i>
+
+</button>
+
+</form>
+
+<!-- Right Icons -->
+
+<div class="icons d-flex align-items-center">
+
+<a href="wishlist.html" class="me-3">
+
+<i class="far fa-heart"></i>
+
+Wishlist
+
+</a>
+
+<a href="cart.html" class="me-3">
+
+<i class="fas fa-shopping-cart"></i>
+
+Cart
+
+</a>
+
+<!-- Profile Dropdown -->
+
+<div class="dropdown">
+
+<a class="dropdown-toggle text-white text-decoration-none"
+
+href="#"
+
+data-bs-toggle="dropdown">
+
+<i class="far fa-user"></i>
+
+Profile
+
+</a>
+
+<ul class="dropdown-menu dropdown-menu-end">
+
+<li>
+
+<a class="dropdown-item"
+
+href="profile.html">
+
+My Profile
+
+</a>
+
+</li>
+
+<li>
+
+<a class="dropdown-item"
+
+href="my-products.html">
+
+My Products
+
+</a>
+
+</li>
+
+<li>
+
+<a class="dropdown-item"
+
+href="#">
+
+Orders
+
+</a>
+
+</li>
+
+<li><hr class="dropdown-divider"></li>
+
+<li>
+
+<a class="dropdown-item"
+
+href="login.html">
+
+Logout
+
+</a>
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- ===========================
+        HERO CAROUSEL
+============================ -->
+
+<div id="heroSlider"
+
+class="carousel slide carousel-fade"
+
+data-bs-ride="carousel">
+
+<div class="carousel-inner">
+
+<!-- Slide 1 -->
+
+<div class="carousel-item active">
+
+<img src="../Assets/banner3.webp"
+
+class="d-block w-100 hero-image"
+
+alt="Hero">
+
+<div class="carousel-caption">
+
+<h1>
+
+Buy Smart.
+
+</h1>
+
+<h1>
+
+Sell Easy.
+
+</h1>
+
+<h1>
+
+Save More.
+
+</h1>
+
+<p>
+
+Buy and Sell Used Campus Essentials
+
+</p>
+
+<a href="products.html"
+
+class="btn btn-danger btn-lg mt-3">
+
+Explore Products
+
+</a>
+
+</div>
+
+</div>
+
+<!-- Slide 2 -->
+
+<div class="carousel-item">
+
+<img src="../Assets/banner2.jfif"
+
+class="d-block w-100 hero-image"
+
+alt="Hero">
+
+<div class="carousel-caption">
+
+<h1>
+
+Everything
+
+</h1>
+
+<h1>
+
+Students Need
+
+</h1>
+
+<p>
+
+Books • Electronics • Furniture • Sports
+
+</p>
+
+<a href="products.html"
+
+class="btn btn-danger btn-lg mt-3">
+
+Shop Now
+
+</a>
+
+</div>
+
+</div>
+
+<!-- Slide 3 -->
+
+<div class="carousel-item">
+
+<img src="../Assets/banner1.jpg"
+
+class="d-block w-100 hero-image"
+
+alt="Hero">
+
+<div class="carousel-caption">
+
+<h1>
+
+One Marketplace
+
+</h1>
+
+<h1>
+
+For Every Student
+
+</h1>
+
+<p>
+
+Exchange • Buy • Sell
+
+</p>
+
+<a href="sell-item.html"
+
+class="btn btn-danger btn-lg mt-3">
+
+Start Selling
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<button
+
+class="carousel-control-prev"
+
+type="button"
+
+data-bs-target="#heroSlider"
+
+data-bs-slide="prev">
+
+<span class="carousel-control-prev-icon"></span>
+
+</button>
+
+<button
+
+class="carousel-control-next"
+
+type="button"
+
+data-bs-target="#heroSlider"
+
+data-bs-slide="next">
+
+<span class="carousel-control-next-icon"></span>
+
+</button>
+
+</div>
+
+<!-- Part 2 Starts Here -->
+ <!-- ===========================
+        SHOP BY CATEGORIES
+=========================== -->
+
+<section class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h2 class="section-title">Shop By Category</h2>
+
+        <p class="text-light">
+            Buy and Sell Everything Inside Your Campus
+        </p>
+
+    </div>
+
+    <div class="row g-4">
+
+        <!-- Books -->
+
+        <div class="col-lg-2 col-md-4 col-6">
+
+            <div class="category-card">
+
+                <img src="../Assets/books.jfif" class="img-fluid">
+
+                <h5>Books</h5>
+
+            </div>
+
+        </div>
+
+        <!-- Electronics -->
+
+        <div class="col-lg-2 col-md-4 col-6">
+
+            <div class="category-card">
+
+                <img src="../Assets/electronics.jfif" class="img-fluid">
+
+                <h5>Electronics</h5>
+
+            </div>
+
+        </div>
+
+        <!-- Furniture -->
+
+        <div class="col-lg-2 col-md-4 col-6">
+
+            <div class="category-card">
+
+                <img src="../Assets/furniture.jfif" class="img-fluid">
+
+                <h5>Furniture</h5>
+
+            </div>
+
+        </div>
+
+        <!-- Sports -->
+
+        <div class="col-lg-2 col-md-4 col-6">
+
+            <div class="category-card">
+
+                <img src="../Assets/sports.jfif" class="img-fluid">
+
+                <h5>Sports</h5>
+
+            </div>
+
+        </div>
+
+        <!-- Lab -->
+
+        <div class="col-lg-2 col-md-4 col-6">
+
+            <div class="category-card">
+
+                <img src="../Assets/labcoat.jfif" class="img-fluid">
+
+                <h5>Lab Items</h5>
+
+            </div>
+
+        </div>
+
+        <!-- Cycles -->
+
+        <div class="col-lg-2 col-md-4 col-6">
+
+            <div class="category-card">
+
+                <img src="../Assets/bicycle.jfif" class="img-fluid">
+
+                <h5>Cycles</h5>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===========================
+        FEATURED PRODUCTS
+=========================== -->
+
+<section class="container py-5">
+
+<div class="text-center mb-5">
+
+<h2 class="section-title">
+
+Featured Products
+
+</h2>
+
+<p class="text-light">
+
+Best Deals Available Today
+
+</p>
+
+</div>
+
+<div class="row g-4">
+
+<!-- Product 1 -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card product-card">
+
+<img src="../Assets/javaprogrammingbook.jfif">
+
+<div class="card-body">
+
+<h5>Java Programming</h5>
+
+<p class="price">
+
+₹350
+
+</p>
+
+<p class="small text-secondary">
+
+Excellent Condition
+
+</p>
+
+<div class="d-grid gap-2">
+
+<a href="product-details.html"
+
+class="btn btn-outline-light">
+
+View Details
+
+</a>
+
+<button class="btn btn-danger">
+
+Add To Cart
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Product 2 -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card product-card">
+
+<img src="../Assets/laptop.jpg">
+
+<div class="card-body">
+
+<h5>Dell Laptop</h5>
+
+<p class="price">
+
+₹28,000
+
+</p>
+
+<p class="small text-secondary">
+
+Core i5 • 8GB RAM
+
+</p>
+
+<div class="d-grid gap-2">
+
+<a href="product-details.html"
+
+class="btn btn-outline-light">
+
+View Details
+
+</a>
+
+<button class="btn btn-danger">
+
+Add To Cart
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Product 3 -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card product-card">
+
+<img src="../Assets/caluculator.jfif">
+
+<div class="card-body">
+
+<h5>Scientific Calculator</h5>
+
+<p class="price">
+
+₹550
+
+</p>
+
+<p class="small text-secondary">
+
+Casio FX991ES
+
+</p>
+
+<div class="d-grid gap-2">
+
+<a href="product-details.html"
+
+class="btn btn-outline-light">
+
+View Details
+
+</a>
+
+<button class="btn btn-danger">
+
+Add To Cart
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Product 4 -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="card product-card">
+
+<img src="../Assets/chair.jfif">
+
+<div class="card-body">
+
+<h5>Study Chair</h5>
+
+<p class="price">
+
+₹1,200
+
+</p>
+
+<p class="small text-secondary">
+
+Like New
+
+</p>
+
+<div class="d-grid gap-2">
+
+<a href="product-details.html"
+
+class="btn btn-outline-light">
+
+View Details
+
+</a>
+
+<button class="btn btn-danger">
+
+Add To Cart
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h2 class="section-title">
+            Why Choose CampusKart?
+        </h2>
+
+        <p class="text-light">
+            A trusted marketplace exclusively for college students.
+        </p>
+
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-lg-3 col-md-6">
+
+            <div class="feature-card text-center">
+
+                <i class="fas fa-shield-alt"></i>
+
+                <h4>Secure Platform</h4>
+
+                <p>
+                    Buy and sell safely within your campus community.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+
+            <div class="feature-card text-center">
+
+                <i class="fas fa-tags"></i>
+
+                <h4>Affordable Prices</h4>
+
+                <p>
+                    Get the best deals on books, gadgets and furniture.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+
+            <div class="feature-card text-center">
+
+                <i class="fas fa-users"></i>
+
+                <h4>Student Community</h4>
+
+                <p>
+                    Connect directly with verified students.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+
+            <div class="feature-card text-center">
+
+                <i class="fas fa-bolt"></i>
+
+                <h4>Fast Transactions</h4>
+
+                <p>
+                    Sell your products within minutes.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CAMPUS STATS ================= -->
+
+<section class="stats-section py-5">
+
+<div class="container">
+
+<div class="row text-center">
+
+<div class="col-lg-3 col-md-6">
+
+<h2>5000+</h2>
+
+<p>Students</p>
+
+</div>
+
+<div class="col-lg-3 col-md-6">
+
+<h2>1200+</h2>
+
+<p>Products Sold</p>
+
+</div>
+
+<div class="col-lg-3 col-md-6">
+
+<h2>850+</h2>
+
+<p>Happy Buyers</p>
+
+</div>
+
+<div class="col-lg-3 col-md-6">
+
+<h2>35+</h2>
+
+<p>Campus Events</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= TESTIMONIALS ================= -->
+
+<section class="container py-5">
+
+<div class="text-center mb-5">
+
+<h2 class="section-title">
+
+Student Reviews
+
+</h2>
+
+<p class="text-light">
+
+What Our Students Say
+
+</p>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-lg-4">
+
+<div class="review-card">
+
+<img src="../Assets/reviews/student1.jpg">
+
+<h5>Rahul Kumar</h5>
+
+<p>
+
+★★★★★
+
+</p>
+
+<p>
+
+Bought engineering books at half price.
+Amazing experience.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="review-card">
+
+<img src="../Assets/reviews/student2.jpg">
+
+<h5>Priya Sharma</h5>
+
+<p>
+
+★★★★★
+
+</p>
+
+<p>
+
+Sold my laptop within one day.
+
+Very easy to use.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-lg-4">
+
+<div class="review-card">
+
+<img src="../Assets/reviews/student3.jpg">
+
+<h5>Arjun Reddy</h5>
+
+<p>
+
+★★★★★
+
+</p>
+
+<p>
+
+Best marketplace for hostel students.
+
+Highly recommended.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= OFFER ================= -->
+
+<section class="offer-section">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-6">
+
+<h2>
+
+Limited Time Offer
+
+</h2>
+
+<h1>
+
+Get 20% OFF
+
+</h1>
+
+<p>
+
+Register today and enjoy premium listing
+benefits absolutely FREE.
+
+</p>
+
+<a href="register.html"
+
+class="btn btn-danger btn-lg">
+
+Register Now
+
+</a>
+
+</div>
+
+<div class="col-lg-6 text-center">
+
+<img src="../Assets/offer.png"
+
+class="img-fluid">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter-section py-5">
+
+    <div class="container">
+
+        <div class="newsletter">
+
+            <h2>Stay Updated</h2>
+
+            <p>
+                Subscribe to receive the latest campus deals and offers.
+            </p>
+
+            <form class="row justify-content-center mt-4">
+
+                <div class="col-lg-5">
+
+                    <input type="email"
+                           class="form-control form-control-lg"
+                           placeholder="Enter your Email">
+
+                </div>
+
+                <div class="col-lg-2 mt-3 mt-lg-0">
+
+                    <button class="btn btn-danger btn-lg w-100">
+
+                        Subscribe
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+<div class="container">
+
+<div class="row gy-5">
+
+<div class="col-lg-4">
+
+<img src="../Assets/logo.png" width="80">
+
+<h3 class="mt-3">CampusKart</h3>
+
+<p>
+
+CampusKart is a secure student marketplace where students can buy,
+sell and exchange books, electronics, furniture and much more.
+
+</p>
+
+</div>
+
+<div class="col-lg-2">
+
+<h4>Quick Links</h4>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="sell-item.html">Sell Item</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="col-lg-3">
+
+<h4>Categories</h4>
+
+<ul>
+
+<li>Books</li>
+
+<li>Electronics</li>
+
+<li>Furniture</li>
+
+<li>Sports</li>
+
+<li>Lab Equipment</li>
+
+</ul>
+
+</div>
+
+<div class="col-lg-3">
+
+<h4>Follow Us</h4>
+
+<div class="social-icons">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+<a href="#"><i class="fab fa-twitter"></i></a>
+
+</div>
+
+<h5 class="mt-4">
+
+support@campuskart.com
+
+</h5>
+
+<p>
+
++91 9876543210
+
+</p>
+
+</div>
+
+</div>
+
+<hr class="my-5">
+
+<div class="text-center">
+
+<p>
+
+© 2026 CampusKart. All Rights Reserved.
+
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+
+
+<!-- ================= BACK TO TOP ================= -->
+
+<button id="topBtn">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JavaScript -->
+
+<script src="../js/script.js"></script>
+
+</body>
+
+</html>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
