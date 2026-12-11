@@ -1,8 +1,4 @@
-// ======================================================
-// CAMPUSKART JAVASCRIPT
-// PHASE 1 - PART 1
-// COMMON WEBSITE FUNCTIONS
-// ======================================================
+
 
 
 console.log("CampusKart JavaScript Loaded");
@@ -1338,7 +1334,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 // =====================================================
-// PHASE 4 - PART 2
+
 // CHECKOUT PAGE
 // =====================================================
 
